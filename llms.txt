@@ -1,0 +1,19 @@
+# nonprofit-citation-notes
+
+> Python service that embeds and deduplicates nonprofit research citations.
+
+## What this repository proves
+
+User outcome: A compact citation collection workflow with deterministic URL deduplication.
+Use case: citation review
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: `src/run.py`
+Verification sources: `tests/test_citations.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
